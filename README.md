@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Central Bank of Armenia — 30 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-24 by Central Bank of Armenia — 30 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | AMD | reference | 97.392 |
-| AUD | AMD | reference | 232.36 |
-| BRL | AMD | reference | 63.232 |
-| BYN | AMD | reference | 118.27 |
-| CAD | AMD | reference | 249.02 |
-| CHF | AMD | reference | 413.23 |
-| CNY | AMD | reference | 53.367 |
-| CZK | AMD | reference | 15.624 |
-| EUR | AMD | reference | 382.16 |
-| GBP | AMD | reference | 456.52 |
-| GEL | AMD | reference | 138.32 |
-| HKD | AMD | reference | 45.644 |
-| INR | AMD | reference | 3.85 |
-| IRR | AMD | reference | 0.00017503 |
-| JPY | AMD | reference | 2.2118 |
-| KGS | AMD | reference | 4.0898 |
-| KZT | AMD | reference | 0.7758 |
-| NOK | AMD | reference | 35.967 |
-| NZD | AMD | reference | 192.19 |
-| PLN | AMD | reference | 86.103 |
-| RUB | AMD | reference | 4.3257 |
-| SEK | AMD | reference | 34.064 |
+| AED | AMD | reference | 97.247 |
+| AUD | AMD | reference | 232.78 |
+| BRL | AMD | reference | 63.228 |
+| BYN | AMD | reference | 118.45 |
+| CAD | AMD | reference | 248.79 |
+| CHF | AMD | reference | 412.79 |
+| CNY | AMD | reference | 53.479 |
+| CZK | AMD | reference | 15.588 |
+| EUR | AMD | reference | 381.62 |
+| GBP | AMD | reference | 456.27 |
+| GEL | AMD | reference | 138.15 |
+| HKD | AMD | reference | 45.569 |
+| INR | AMD | reference | 3.8477 |
+| IRR | AMD | reference | 0.00017443 |
+| JPY | AMD | reference | 2.2056 |
+| KGS | AMD | reference | 4.0845 |
+| KZT | AMD | reference | 0.7795 |
+| NOK | AMD | reference | 35.922 |
+| NZD | AMD | reference | 192.35 |
+| PLN | AMD | reference | 86.228 |
+| RUB | AMD | reference | 4.3327 |
+| SEK | AMD | reference | 33.99 |
 | SGD | AMD | reference | 274.91 |
-| TJS | AMD | reference | 38.659 |
-| UAH | AMD | reference | 7.9489 |
-| USD | AMD | reference | 357.69 |
-| UZS | AMD | reference | 0.029678 |
-| XAG | AMD | reference | 14675.864 |
-| XAU | AMD | reference | 1290389.942 |
-| XDR | AMD | reference | 475.21 |
+| TJS | AMD | reference | 38.606 |
+| UAH | AMD | reference | 7.9416 |
+| USD | AMD | reference | 357.19 |
+| UZS | AMD | reference | 0.029526 |
+| XAG | AMD | reference | 14766.376 |
+| XAU | AMD | reference | 1279379.3 |
+| XDR | AMD | reference | 474.19 |
 
 </details>
 
