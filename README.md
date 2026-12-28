@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-25 by Central Bank of Armenia — 30 rates. Updated 2026-12-25.</summary>
+<summary>Table as text: published 2026-12-28 by Central Bank of Armenia — 30 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | AMD | reference | 97.236 |
-| AUD | AMD | reference | 232.17 |
-| BRL | AMD | reference | 63.218 |
-| BYN | AMD | reference | 118.77 |
-| CAD | AMD | reference | 248.75 |
-| CHF | AMD | reference | 412.72 |
-| CNY | AMD | reference | 53.455 |
-| CZK | AMD | reference | 15.626 |
-| EUR | AMD | reference | 381.56 |
-| GBP | AMD | reference | 456.2 |
-| GEL | AMD | reference | 138.15 |
-| HKD | AMD | reference | 45.561 |
-| INR | AMD | reference | 3.8471 |
-| IRR | AMD | reference | 0.0001744 |
-| JPY | AMD | reference | 2.2052 |
-| KGS | AMD | reference | 4.0838 |
-| KZT | AMD | reference | 0.78256 |
-| NOK | AMD | reference | 35.92 |
-| NZD | AMD | reference | 192.31 |
-| PLN | AMD | reference | 86.472 |
-| RUB | AMD | reference | 4.3452 |
-| SEK | AMD | reference | 33.985 |
-| SGD | AMD | reference | 274.88 |
-| TJS | AMD | reference | 38.6 |
-| UAH | AMD | reference | 7.9679 |
-| USD | AMD | reference | 357.13 |
-| UZS | AMD | reference | 0.029537 |
-| XAG | AMD | reference | 14763.887 |
-| XAU | AMD | reference | 1279161.6 |
-| XDR | AMD | reference | 474.51 |
+| AED | AMD | reference | 97.179 |
+| AUD | AMD | reference | 231.9 |
+| BRL | AMD | reference | 63.184 |
+| BYN | AMD | reference | 118.71 |
+| CAD | AMD | reference | 248.57 |
+| CHF | AMD | reference | 412.74 |
+| CNY | AMD | reference | 53.406 |
+| CZK | AMD | reference | 15.563 |
+| EUR | AMD | reference | 381.28 |
+| GBP | AMD | reference | 455.85 |
+| GEL | AMD | reference | 137.97 |
+| HKD | AMD | reference | 45.533 |
+| INR | AMD | reference | 3.8227 |
+| IRR | AMD | reference | 0.00017431 |
+| JPY | AMD | reference | 2.1937 |
+| KGS | AMD | reference | 4.0816 |
+| KZT | AMD | reference | 0.78404 |
+| NOK | AMD | reference | 35.886 |
+| NZD | AMD | reference | 191.93 |
+| PLN | AMD | reference | 85.937 |
+| RUB | AMD | reference | 4.3376 |
+| SEK | AMD | reference | 33.956 |
+| SGD | AMD | reference | 274.34 |
+| TJS | AMD | reference | 38.581 |
+| UAH | AMD | reference | 7.9388 |
+| USD | AMD | reference | 356.94 |
+| UZS | AMD | reference | 0.029521 |
+| XAG | AMD | reference | 14755.8 |
+| XAU | AMD | reference | 1278477.3 |
+| XDR | AMD | reference | 474.26 |
 
 </details>
 
